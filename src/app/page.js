@@ -3,6 +3,7 @@ import styles from "./page.module.css";
 import Link from "next/link";
 import { useDemo } from "@/components/DemoProvider";
 import ReceivedDocuments from "@/components/ReceivedDocuments";
+import Image from "next/image";
 import { useState } from "react";
 
 function Icon({ name, ...props }) {
@@ -155,17 +156,17 @@ export default function Home() {
       <aside className={styles.sidebar}>
         <a
           href="#overview"
-          className={styles.brand}
+          className={styles.officialBrand}
           aria-label="Kolinz Conseil, accueil"
         >
-          <span className={styles.brandMark} aria-hidden="true">
-            k<span>.</span>
-          </span>
-
-          <span className={styles.brandName}>
-            kolinz
-            <small>CONSEIL</small>
-          </span>
+          <Image
+            src="/images/kolinz-logo.png"
+            alt="Kolinz Conseil"
+            width={300}
+            height={110}
+            priority
+            className={styles.officialLogo}
+          />
         </a>
 
         <div className={styles.workspaceLabel}>
