@@ -275,7 +275,7 @@ export default function ImportPage() {
               <h3>Extraire les informations</h3>
               <p>
                 Le service OCR sera connecté ici pour lire la facture et
-                préparer les champs à vérifier
+                préparer les champs à vérifier.
               </p>
               <span className={styles.pendingBadge}>OCR non connecté</span>
             </div>
